@@ -20,11 +20,11 @@
     renderer="colorManagement: true"
     vr-mode-ui="enabled: false"
     device-orientation-permission-ui="enabled: false">
-    <!-- 表示する画像 -->
+    <!-- アップロードした.glbファイルを指定 -->
     <a-assets>
       <img
         id="myImage"
-        src="./seikai.jpg"
+        src="./2,自由課題➁.glb"
         crossorigin="anonymous">
     </a-assets>
     <!-- カメラ -->
@@ -32,7 +32,7 @@
       position="0 0 0"
       look-controls="enabled: false">
     </a-camera>
-    <!-- 画像認識したときに表示 -->
+    <!-- マーカー認識時に3Dモデルを表示 -->
     <a-entity mindar-image-target="targetIndex: 0">
       <a-plane
         src="#myImage"
